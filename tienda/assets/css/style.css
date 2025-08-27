@@ -1,7 +1,11 @@
-header {
+body {
+    background-color: #929292;
+}
+
+.conteiner {
     background-color: #787777;
     display: flex;
-    justify-content: space-between;
+
     padding: .5rem 2rem; 
     height: 120px;
     width: 100%;
@@ -11,11 +15,16 @@ header {
     z-index: 10;
 
 }
-
+.menu{
+  margin-left: 50px;
+  margin-top: 20px;
+}
+.logo-header{
+    left: auto;
+}
 .logo-header img   {
     width: 100px; 
-    align-items: center; 
+    align-items: center;
+
 }
-body {
-    background-color: #473838;
-}
+
